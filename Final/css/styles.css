@@ -157,9 +157,11 @@ footer{
     transform: translate(-50%, -50%);
     top: 60%;
     letter-spacing: 2px;
+    /*transition makes it fade*/
     transition: color 0.25s ease;
 }
 
+/*when the explore link is hovered over change its color with transition from above*/
 .explore-btn:hover {
     color: #00ff08;
 }
@@ -178,4 +180,75 @@ footer{
     text-shadow: 0 0 15px #eaff00;
     font-family: "DotGothic16";
     text-align: center;
+}
+
+/* CARD STYLING */
+
+#card-container{
+    display:flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 5%;
+    margin-top: 15px;
+    transition: 0.5s ease transform;
+    margin-bottom: 35%;
+}
+
+.card{
+    min-width: 350px;
+    background-color: #321883;
+    padding: 10px;
+    border: 3px solid #28116c;
+    border-radius: 0;
+    box-shadow: 0 5px 0 #200e57;
+    color: #eaff00;
+    font-family: "DotGothic16";
+    transition: border-color 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease, transform 0.25s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.card-img{
+    min-width: 150px;
+    max-width: 300px;
+    aspect-ratio:1.5/1;
+    height: auto;
+    background-color: #200e57;
+    border: 2px solid #f3f334;
+    border-radius: 0;
+    padding: 2px;
+    box-shadow: 0 0 8px #ffff099b;
+}
+
+.card:hover{
+    transform: scale(1.08);
+    background-color: #3c19a4;
+    border-color: #f3f334;
+    box-shadow: 0 5px 0 #200e57, 0 0 15px #eeee1f88;
+}
+
+.card-header{
+    color: #f3f334;
+    text-decoration: none;
+    font-size: 1.5rem;
+    font-family: "DotGothic16";
+}
+
+.price-label {
+    font-family: "DotGothic16";
+}
+
+.before-price {
+    color: #b60e16;
+    text-decoration-line: line-through;
+    text-decoration-style: dashed;
+    font-size: 0.75rem;
+}
+
+.after-price {
+    color: #f3f334;
+    text-shadow: 0 0 8px #f3f334;
 }

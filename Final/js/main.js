@@ -21,6 +21,21 @@ const pages = {
         title: "Contact",
         description: "Get in touch with Historic Handhelds.",
         robots: "index, follow"
+    },
+    game_gear: {
+        title: "Game Gear",
+        description: "The Sega Game Gear",
+        robots: "noindex, nofollow"
+    },
+    game_boy: {
+        title: "Game Boy",
+        description: "The Nintendo Game Boy",
+        robots: "noindex, nofollow"
+    },
+    atari_lynx: {
+        title: "Atari Lynx",
+        description: "The Atari Lynx Handheld Console",
+        robots: "noindex, nofollow"
     }
 };
 
@@ -32,5 +47,5 @@ render("#site-header", createHeader(page));
 render("#site-footer", createFooter(siteName));
 
 for(let i = 0; i < products.length; i++){
-    render(`#shop-card-${i}`, createCard(products.at(i).label, products.at(i).href, products.at(i).img));
+    render(`#shop-card-${i}`, createCard(products.at(i).label, products.at(i).href, products.at(i).img, products.at(i).price));
 }

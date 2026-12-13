@@ -10,9 +10,9 @@ const navLinks = [
 ];
 
 const products = [
-    {label:"Game Boy", href:"./products/game-boy.html", img: "./img/Game-Boy.png"},
-    {label:"Game Gear", href:"./products/game-gear.html", img: "./img/Sega-Game-Gear.png"},
-    {label:"Atari Lynx", href:"./products/atari-lynx.html", img: "./img/Atari-Lynx.png"}
+    {label:"Game Boy", href:"./products/game-boy.html", img: "./img/Game-Boy.png",  price: 95.99},
+    {label:"Game Gear", href:"./products/game-gear.html", img: "./img/Sega-Game-Gear.png",  price: 125.99},
+    {label:"Atari Lynx", href:"./products/atari-lynx.html", img: "./img/Atari-Lynx.png", price: 155.99}
 ]
 
 function escapeAttribute(text) {
@@ -62,12 +62,11 @@ function createFooter(name, year = new Date().getFullYear()) {
     `;
 }
 
-function createCard(label, href, img){
+function createCard(label, href, img, price){
     return `
-        <div class="card">
             <img src="${img}" class="card-img">
             <a class="card-header" href="${href}">${label}</a>
-        </div>
+            <p class="card-price"><span class="before-price">${price}</span> <span class="sale-price bold-text">${(price/2).toFixed(2)}</span></p>
     `
 }
 
