@@ -1,0 +1,167 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: #200e57;
+}
+
+.bold-text{
+    font-weight: bold;
+}
+
+.ul-text{
+    text-decoration: underline;
+}
+
+header{
+    background-color: #321883;
+    border-bottom: 2px solid #f3f334;
+    width: 100%;
+    min-height: 100px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+@keyframes neon-flicker {
+  0%, 19%, 21%, 23%, 25%, 54%, 56%, 100% {
+    opacity: 1;
+    text-shadow: 
+      0 0 5px #f3f334,
+      0 0 15px #ffff5c,
+      0 0 30px #c8c828;
+  }
+  20%, 24%, 55% {
+    opacity: 0.4;
+    text-shadow: none;
+  }
+}
+
+.logo{
+    color:#f3f334;
+    font-size: 2rem;
+    text-decoration: none;
+    padding-left: 10px;
+    font-family: "Sixtyfour";
+    text-shadow: #f3f334 0 0 5px;
+    animation: neon-flicker 3s linear infinite;
+}
+
+header>nav>menu {
+    display: flex;
+    flex-direction: row;
+    align-self: flex-end;
+    gap: 20px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    font-size: 1.4rem;
+}
+
+header > nav {
+    /* Move Nav To the Right of header*/
+    margin-left: auto;
+    margin-right: 10px;
+}
+
+/*styling in header links*/
+header>nav>menu>li>a{
+    font-family: "DotGothic16";
+    color:#ffff5c;
+    padding: 5px 20px;
+    background-color: #3c19a4;
+    border: 3px solid #28116c;
+    box-shadow: 0 5px 0 #200e57;
+    text-decoration: none;
+}
+
+/* styling to make the link buttons flicker when hovered over */
+@keyframes terminal-flicker {
+    /* percentages mean how long into the animation you want each flicker to happen */
+  0%, 19%, 21%, 23%, 25%, 54%, 56%, 100% {
+    opacity: 1;
+    text-shadow: 
+      0 0 5px #2fff33,
+      0 0 15px #09f91d,
+      0 0 30px #21c326;
+  }
+  20%, 24%, 55% {
+    opacity: 0.4;
+    text-shadow: none;
+  }
+}
+/* when the links are hovered over */
+header>nav>menu>li>a:hover{
+    background-color: #000000;
+    color: #09ff00;
+    /* Animate the buttons with the terminal flicker effect */
+    animation: terminal-flicker 1.5s linear infinite;
+}
+
+.site-backdrop{
+    width: 100%;
+    height: auto;
+    max-height: 80%;
+    filter: brightness(0.25);
+}
+
+/* So we can move it realtively to where it would usually be on the page */
+#welcome-banner{
+    position: relative;
+}
+
+#site-description{
+    color: #eaff00;
+    font-size: 5rem;
+    position: absolute;
+    /*40% away from the top 50% away from the left so middle*/
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 60%;
+    text-align: center;
+    margin: 0;
+    font-family: "Zen Dots";
+    font-weight: bold;
+    text-shadow: 0 0 5px #eaff00;
+}
+
+footer{
+    margin-top: 0;
+    background-color: #321883;
+    border-bottom: 2px solid #f3f334;
+    width: 100%;
+    min-height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color:#eaff00;
+    font-family: "DotGothic16";
+}
+
+.explore-btn {
+    background-color: #28116c;
+    box-shadow: 0 0 8px #dcdc00;
+    padding: 15px 65px;
+    font-family: "DotGothic16";
+    border: 2px solid #fcfc00;
+    text-shadow: 0 0 8px #fcfc00;
+    color: #fcfc00;
+    font-size: 2.5rem;
+    position: absolute;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    top: 60%;
+    letter-spacing: 2px;
+    text-decoration: none;
+    transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.explore-btn:hover {
+    background-color: #3c19a4;
+    color: #ffffff;
+}

@@ -44,11 +44,11 @@ header>h1{
 
 /* train tracks */
 header>h1>span{
-    text-decoration: underline dashed #DDD 1px;
+    text-decoration: underline dashed #DDD 2px;
     text-underline-offset: 6px;
 }
 
-header>nav>menu>ul {
+header>nav>menu {
     display: flex;
     flex-direction: row;
     align-self: flex-end;
