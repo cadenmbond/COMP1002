@@ -28,6 +28,7 @@ header{
 }
 
 @keyframes neon-flicker {
+    /*percentages mean what % of time into the animation you want the things to occur*/
   0%, 19%, 21%, 23%, 25%, 54%, 56%, 100% {
     opacity: 1;
     text-shadow: 
@@ -48,6 +49,7 @@ header{
     padding-left: 10px;
     font-family: "Sixtyfour";
     text-shadow: #f3f334 0 0 5px;
+    /* use the flicker animation lasting 3 seconds */
     animation: neon-flicker 3s linear infinite;
 }
 
@@ -130,8 +132,8 @@ header>nav>menu>li>a:hover{
     text-shadow: 0 0 5px #eaff00;
 }
 
+/*apply mostly same styles as header*/
 footer{
-    margin-top: 0;
     background-color: #321883;
     border-bottom: 2px solid #f3f334;
     width: 100%;
@@ -142,26 +144,22 @@ footer{
     color:#eaff00;
     font-family: "DotGothic16";
 }
-
+/*Button to get users attention to explore more of the site*/
 .explore-btn {
-    background-color: #28116c;
-    box-shadow: 0 0 8px #dcdc00;
     padding: 15px 65px;
     font-family: "DotGothic16";
-    border: 2px solid #fcfc00;
-    text-shadow: 0 0 8px #fcfc00;
+    text-shadow: 0 0 15px #fcfc00;
     color: #fcfc00;
     font-size: 2.5rem;
+    /*absolute position so position changes relative to where nearest parent is [so welcome banner]*/
     position: absolute;
     left: 50%;
     transform: translate(-50%, -50%);
     top: 60%;
     letter-spacing: 2px;
-    text-decoration: none;
-    transition: background-color 0.25s ease, color 0.25s ease;
+    transition: color 0.25s ease;
 }
 
 .explore-btn:hover {
-    background-color: #3c19a4;
-    color: #ffffff;
+    color: #00ff08;
 }
