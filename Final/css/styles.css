@@ -163,3 +163,19 @@ footer{
 .explore-btn:hover {
     color: #00ff08;
 }
+
+#sale-banner{
+    width:100%;
+    text-align: center;
+    background-color: #eaff00;
+    font-family:"DotGothic16";
+}
+
+#shop-header{
+    font-size: 2rem;
+    margin-top: 10px;
+    color:#eaff00;
+    text-shadow: 0 0 15px #eaff00;
+    font-family: "DotGothic16";
+    text-align: center;
+}

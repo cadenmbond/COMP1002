@@ -9,6 +9,12 @@ const navLinks = [
     { label: "Contact", href: "contact.html", page: "contacts" }
 ];
 
+const products = [
+    {label:"Game Boy", href:"./products/game-boy.html", img: "./img/Game-Boy.png"},
+    {label:"Game Gear", href:"./products/game-gear.html", img: "./img/Sega-Game-Gear.png"},
+    {label:"Atari Lynx", href:"./products/atari-lynx.html", img: "./img/Atari-Lynx.png"}
+]
+
 function escapeAttribute(text) {
     return String(text)
         .replace(/&/g, "&amp;")
@@ -54,6 +60,15 @@ function createFooter(name, year = new Date().getFullYear()) {
         <p>&copy; ${year} ${name}. All rights reserved.</p>
         <p>64 Something Road East</p>
     `;
+}
+
+function createCard(label, href, img){
+    return `
+        <div class="card">
+            <img src="${img}" class="card-img">
+            <a class="card-header" href="${href}">${label}</a>
+        </div>
+    `
 }
 
 function render(selector, html) {

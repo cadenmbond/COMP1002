@@ -30,3 +30,7 @@ renderHead(createMetadata(meta.title, meta.description, meta.robots));
 
 render("#site-header", createHeader(page));
 render("#site-footer", createFooter(siteName));
+
+for(let i = 0; i < products.length; i++){
+    render(`#shop-card-${i}`, createCard(products.at(i).label, products.at(i).href, products.at(i).img));
+}
