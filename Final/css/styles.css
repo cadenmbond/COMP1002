@@ -135,7 +135,7 @@ header>nav>menu>li>a:hover{
 /*apply mostly same styles as header*/
 footer{
     background-color: #321883;
-    border-bottom: 2px solid #f3f334;
+    border-top: 2px solid #f3f334;
     width: 100%;
     min-height: 100px;
     display: flex;
@@ -301,7 +301,6 @@ footer{
     grid-column: 2;
     grid-row: 2;
     color: #ffffff;
-    font-family: Arial, sans-serif;
     font-size: 1.1rem;
     line-height: 1.9;
     margin: 0;
@@ -321,7 +320,6 @@ footer{
     grid-column: 2;
     grid-row: 4;
     color: #ffffff;
-    font-family: Arial, sans-serif;
     font-size: 1rem;
     line-height: 2.2;
     margin: -15px 0 0;
@@ -371,6 +369,16 @@ footer{
     text-decoration: underline;
 }
 
+.contact-header{
+    font-size: 2rem;
+    margin-top: 10px;
+    color:#eaff00;
+    text-shadow: 0 0 15px #eaff00;
+    font-family: "DotGothic16";
+    text-align: center;
+    text-decoration: underline;
+}
+
 .map-container{
     display: flex;
     flex-direction: row;
@@ -382,4 +390,8 @@ footer{
     min-width: 500px;
     height: auto;
     max-height: 800px;
+}
+
+.item-description{
+    font-family: "Roboto Condensed";
 }

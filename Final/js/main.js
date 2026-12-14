@@ -55,7 +55,7 @@ else {
     renderHead(createMetadata(meta.title, meta.description, meta.robots));
 }
 
- render("#site-footer", createFooter(page));
+ render("#site-footer", createFooter(siteName));
 
 for (let i = 0; i < products.length; i++) {
     render(`#shop-card-${i}`, createCard(products.at(i).label, products.at(i).href, products.at(i).img, products.at(i).price));

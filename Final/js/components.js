@@ -32,11 +32,9 @@ function createMetadata(title, description, robots = "index, nofollow") {
     const fullTitle = `${title} | ${siteName}`;
 
     return `
-        <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <meta name="robots" content="${escapeAttribute(robots)}">
         <meta name="description" content="${escapeAttribute(description)}">
-        <title>${escapeAttribute(fullTitle)}</title>
     `;
 }
 
