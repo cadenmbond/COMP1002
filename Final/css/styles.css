@@ -343,7 +343,7 @@ footer{
     font-family: "DotGothic16";
 }
 
-h4{
+.about-container h3{
     color: #eeee30;
     text-shadow: 0 0 10px #eeee30;
     font-size: 2rem;
