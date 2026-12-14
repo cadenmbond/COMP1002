@@ -21,7 +21,10 @@ const pages = {
         title: "Contact",
         description: "Get in touch with Historic Handhelds.",
         robots: "index, follow"
-    },
+    }
+};
+
+const productPages = {
     game_gear: {
         title: "Game Gear",
         description: "The Sega Game Gear",
@@ -37,15 +40,23 @@ const pages = {
         description: "The Atari Lynx Handheld Console",
         robots: "noindex, nofollow"
     }
-};
+}
 
-const meta = pages[page];
+if (page === "game_gear" || page === "game_boy" || page === "atari_lynx") {
+    render("#site-header", createProductHeader(page));
 
-renderHead(createMetadata(meta.title, meta.description, meta.robots));
+    const meta = productPages[page];
+    renderHead(createMetadata(meta.title, meta.description, meta.robots));
+}
+else {
+    render("#site-header", createHeader(page));
 
-render("#site-header", createHeader(page));
-render("#site-footer", createFooter(siteName));
+    const meta = pages[page];
+    renderHead(createMetadata(meta.title, meta.description, meta.robots));
+}
 
-for(let i = 0; i < products.length; i++){
+ render("#site-footer", createFooter(page));
+
+for (let i = 0; i < products.length; i++) {
     render(`#shop-card-${i}`, createCard(products.at(i).label, products.at(i).href, products.at(i).img, products.at(i).price));
 }

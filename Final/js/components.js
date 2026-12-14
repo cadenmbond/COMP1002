@@ -9,6 +9,13 @@ const navLinks = [
     { label: "Contact", href: "contact.html", page: "contacts" }
 ];
 
+const productNavLinks = [
+    { label: "About", href: "../about.html", page: "about" },
+    { label: "Shop", href: "../shop.html", page: "shop" },
+    { label: "Contact", href: "../contact.html", page: "contacts" }
+];
+
+
 const products = [
     {label:"Game Boy", href:"./products/game-boy.html", img: "./img/Game-Boy.png",  price: 95.99},
     {label:"Game Gear", href:"./products/game-gear.html", img: "./img/Sega-Game-Gear.png",  price: 125.99},
@@ -47,6 +54,28 @@ function createHeader(currentPage) {
     }).join("");
     return `
         <a class="logo" href="index.html">${siteName}</a>
+        <nav>
+            <menu>
+                ${links}
+            </menu>
+        </nav>
+    `;
+}
+
+function createProductHeader(currentPage) {
+    const links = productNavLinks.map(link => {
+        const current = link.page === currentPage ? 'aria-current="page"' : "";
+
+        return `
+            <li>
+                <a href="${link.href}" ${current}>
+                    ${link.label}
+                </a>
+            </li>
+        `;
+    }).join("");
+    return `
+        <a class="logo" href="../index.html">${siteName}</a>
         <nav>
             <menu>
                 ${links}
