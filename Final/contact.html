@@ -2,25 +2,84 @@
 <html lang="en">
 
 <head>
-  <!--all the meta data will be called in with a template-->
+  <!-- all the meta data will be called in with a template -->
   <link rel="stylesheet" href="./css/styles.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DotGothic16&family=Sixtyfour:BLED,SCAN@25,-1&display=swap"
+  <link
+    href="https://fonts.googleapis.com/css2?family=DotGothic16&family=Sixtyfour:BLED,SCAN@25,-1&family=Zen+Dots&display=swap"
     rel="stylesheet">
-  <!--defer wall until the whole page is rendered before running the script-->
+  <!-- defer until the whole page is rendered before running the script -->
   <script src="./js/components.js" defer></script>
   <script src="./js/main.js" defer></script>
 </head>
-
-<!-- data-page tells our JavaScript which page this is -->
 
 <body data-page="contact">
 
   <!-- Empty placeholders. JavaScript fills them in. -->
   <header id="site-header"></header>
 
+  <h2 class="about-header">Contact Us</h2>
 
+  <!-- Container for contact info -->
+  <div class="about-container">
+
+    <h4>Get In Touch</h4>
+    <!-- Info text -->
+    <p class="about-text">
+      Have a question about a console, looking to sell your old handheld,
+      or just want to talk retro gaming? We'd love to hear from you.
+      At Historic Handhelds, we're always happy to help fellow collectors
+      and retro gaming enthusiasts.
+    </p>
+
+    <h4>Our Contact Information</h4>
+    <!-- Company email -->
+    <p class="about-text">
+      Email: companyemail@hostorichandhelds.com
+    </p>
+    <!-- Company phone -->
+    <p class="about-text">
+      Phone: 705-705-7057
+    </p>
+    <!-- Company address -->
+    <p class="about-text">
+      Address: 123 Retro Lane Innisfil Ontario Canada
+    </p>
+
+    <h4>Find Us</h4>
+    
+    <p class="about-text">
+      We're based in Innisfil, Ontario in a random grass field. Check out our location below.
+    </p>
+    <!-- Google maps iframe with the company location -->
+    <div class="map-container">
+      <iframe src="https://maps.google.com/maps?q=44.3000,-79.6500&z=16&output=embed" allowfullscreen="false"></iframe>
+    </div>
+    <!-- business hours -->
+    <h4>Business Hours</h4>
+
+    <p class="about-text">
+      Monday to Friday: 9:00 AM - 6:00 PM
+    </p>
+
+    <p class="about-text">
+      Saturday: 10:00 AM - 4:00 PM
+    </p>
+
+    <p class="about-text">
+      Sunday: Closed
+    </p>
+
+    <h4>We Look Forward to Hearing From You!</h4>
+    <!-- More info text -->
+    <p class="about-text">
+      Whether you're buying your first Game Boy, searching for a Sega Game
+      Gear, or looking to add an Atari Lynx to your collection, Historic
+      Handhelds is here to help.
+    </p>
+
+  </div>
 
   <footer id="site-footer"></footer>
 

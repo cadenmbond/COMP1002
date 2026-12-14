@@ -87,7 +87,7 @@ function createProductHeader(currentPage) {
 function createFooter(name, year = new Date().getFullYear()) {
     return `
         <p>&copy; ${year} ${name}. All rights reserved.</p>
-        <p>64 Something Road East</p>
+        <p> 44°18'00.0"N 79°39'00.0"W</p>
     `;
 }
 

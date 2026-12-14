@@ -370,3 +370,16 @@ h4{
     text-align: center;
     text-decoration: underline;
 }
+
+.map-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.map-container iframe{
+    min-width: 500px;
+    height: auto;
+    max-height: 800px;
+}

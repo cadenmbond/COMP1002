@@ -1,0 +1,26 @@
+[33m234af4a[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m HEAD@{0}: reset: moving to HEAD~1
+[33m29c7542[m HEAD@{1}: reset: moving to HEAD~1
+[33m67ff900[m[33m ([m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m HEAD@{2}: commit: Comments and footer fixes
+[33m29c7542[m HEAD@{3}: commit: contact page
+[33m234af4a[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m HEAD@{4}: commit: About styling product styling
+[33m3937eea[m HEAD@{5}: commit: Cosmetic changes and finished shop page
+[33m64c1163[m HEAD@{6}: commit: added card function to js
+[33m6dc39a0[m HEAD@{7}: commit: Changes to styling and more comments
+[33m24ed257[m HEAD@{8}: commit: Initial commmit of final assignment
+[33m2cd0d0e[m HEAD@{9}: commit: Final Edits
+[33m83676bd[m HEAD@{10}: commit: Edits to credits and Top text
+[33m502f220[m HEAD@{11}: commit: Finished Headers and Credits
+[33m9a2a43b[m HEAD@{12}: commit: Finished Header Begun Text
+[33mf35fd3b[m HEAD@{13}: commit: Changed Header Background
+[33m73157f1[m HEAD@{14}: commit: Initial Commit of Assignment 3
+[33m65604f7[m HEAD@{15}: commit: removed syntax error in css and did recommended w3c validator changes
+[33m87fb506[m HEAD@{16}: commit: Final Style changes, Change height attributes to min height attribute
+[33m3c127ed[m HEAD@{17}: commit: Styled rest of video cards, styled video container
+[33ma523b80[m HEAD@{18}: commit: styling changes and font style changes
+[33m643bfa4[m HEAD@{19}: commit: Removed box shadow from verse container
+[33m86e3b5f[m HEAD@{20}: commit: Added Styling to Header and Lyric Cards
+[33mc02ac03[m HEAD@{21}: commit: remove previous styles
+[33m8040122[m HEAD@{22}: commit: Styled Lyric Cards, Minor HTML changes
+[33m64a8a5e[m HEAD@{23}: commit: Header styling
+[33mbcf1755[m HEAD@{24}: commit: Formatting Changes
+[33m26aecb2[m HEAD@{25}: clone: from https://github.com/cadenmbond/COMP1002.git
